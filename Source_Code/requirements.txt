@@ -1,0 +1,7 @@
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+cma>=3.3.0        # Required for Experiment 4 & 5 (CMA-ES benchmark)
+gurobipy>=13.0.0  # Required for Experiment 6 (Exact MILP Ground Truth)
